@@ -1,0 +1,67 @@
+.app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 50%, #0d0d0d 100%);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.triggerButton {
+    padding: 14px 32px;
+    font-size: 17px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #21a038 0%, #178a2a 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 15px rgba(33, 160, 56, 0.35);
+    letter-spacing: 0.3px;
+}
+
+.triggerButton:hover {
+    background: linear-gradient(135deg, #25b840 0%, #1a9a30 100%);
+    box-shadow: 0 6px 20px rgba(33, 160, 56, 0.45);
+    transform: translateY(-2px);
+}
+
+.triggerButton:active {
+    transform: translateY(0);
+}
+
+.resetButton {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: transparent;
+    color: #888;
+    border: 1px solid #3d3d3d;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.resetButton:hover {
+    border-color: #555;
+    color: #e0e0e0;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.status {
+    font-size: 15px;
+    color: #b0b0b0;
+    padding: 12px 24px;
+    background-color: rgba(33, 160, 56, 0.1);
+    border-radius: 8px;
+    border: 1px solid rgba(33, 160, 56, 0.3);
+}
+
+
